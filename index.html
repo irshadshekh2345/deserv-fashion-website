@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DESERV Fashion — Premium Menswear, Mira Road East</title>
+<meta name="description" content="DESERV Fashion: T-shirts, hoodies, sweatshirts, leather jackets, shirts and waffle tees. Premium menswear in Mira Road East, Mumbai.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230b0b0d'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23c9a227' font-family='Georgia'%3ED%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div id="offer-bar"></div>
+<header id="site-header">
+  <a class="logo" href="#/">
+    <span class="logo-mark">D</span>
+    <span class="logo-text">DESERV<small>FASHION</small></span>
+  </a>
+  <nav id="main-nav">
+    <a href="#/">Home</a>
+    <a href="#/shop">Shop</a>
+    <a href="#/shop?cat=Leather%20Jackets">Leather Jackets</a>
+    <a href="#/shop?cat=Hoodies">Hoodies</a>
+    <a href="#/admin">Admin</a>
+  </nav>
+  <div class="header-actions">
+    <a class="icon-btn" href="#/shop" aria-label="Search products" title="Search">⌕</a>
+    <a class="icon-btn cart-btn" href="#/cart" aria-label="Cart" title="Cart">🛒<span id="cart-count">0</span></a>
+    <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="logo-text footer-logo">DESERV<small>FASHION</small></div>
+      <p>Premium menswear crafted for distinction. Heavyweight essentials, jackets and street-ready fits.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="#/shop?cat=T-Shirts">T-Shirts</a>
+      <a href="#/shop?cat=Hoodies">Hoodies</a>
+      <a href="#/shop?cat=Leather%20Jackets">Leather Jackets</a>
+      <a href="#/shop?cat=Shirts">Shirts</a>
+      <a href="#/shop?cat=Track%20Jackets">Track Jackets</a>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <a href="#/cart">Your Cart</a>
+      <a href="#/checkout">Checkout</a>
+      <a href="#/admin">Admin Panel</a>
+    </div>
+    <div>
+      <h4>Visit Us</h4>
+      <p id="footer-store">Mira Road East, Mumbai</p>
+      <p id="footer-timing">Open all days</p>
+      <p>Payment: UPI QR at checkout</p>
+    </div>
+  </div>
+  <div class="footer-bottom">WhatsApp: <a href="https://wa.me/918169592839">+91 81695 92839</a> · © <span id="year"></span> DESERV Fashion. All rights reserved · Mira Road East, Mumbai</div>
+</footer>
+
+<a id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.6 1.9 6.6L4 29l7.7-1.9c1.3.7 2.8 1 4.3 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm5.9 16.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+</a>
+<div id="toast"></div>
+<script src="products-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
